@@ -2,14 +2,14 @@
 
 [Deutsch](README.md) · **English** · [Español](README_ES.md)
 
-**Project management right inside Obsidian.**
+**Obsidian community plugin for project management.**
 Projects, tasks, minutes, recurring meetings and your whole team: at a glance, as a tab in Obsidian, and everything stays plain Markdown.
 
-`Obsidian plugin` `macOS` `Windows` `Linux` `iPhone · iPad · Android` `100 % local` `🇩🇪 🇬🇧 🇫🇷 🇮🇹 🇪🇸 🇷🇴`
+`Obsidian community plugin` `ID: ict-techniker` `macOS` `Windows` `Linux` `iPhone · iPad · Android` `100 % local` `🇩🇪 🇬🇧 🇫🇷 🇮🇹 🇪🇸 🇷🇴`
 
 [![Today: every due task at a glance](bilder/marketing/hero_en.png)](bilder/marketing/hero_en.png)
 
-**[⬇ Install now](INSTALLATION_EN.md)** · [User guide](docs/Guide_EN.md) · [All languages](docs/README.md) · [Changelog](CHANGELOG.md)
+**[Install as a plugin](INSTALLATION_EN.md)** · [User guide](docs/Guide_EN.md) · [All languages](docs/README.md)
 
 ---
 
@@ -23,7 +23,7 @@ That question should take ten seconds to answer, not ten minutes.
 
 ## The solution
 
-ICT-Techniker adds a lean project management interface directly inside Obsidian. No second tool, no cloud, no data silo: the plugin reads and writes ordinary Markdown files in your vault.
+ICT-Techniker is a community plugin for Obsidian. It adds a lean project management interface directly inside Obsidian. No second tool, no cloud, no data silo: the plugin reads and writes ordinary Markdown files in your vault.
 
 | | |
 |---|---|
@@ -92,74 +92,51 @@ Switch the interface with one click. Templates and folder names are created in t
 - 👀 Hover preview on every link
 - 📊 Optional Dataview queries in every project overview
 
-## Plugin and background agent
+## Plugin at a glance
 
-ICT-Techniker has two parts that read and write exactly the same files. The plugin is all most people need.
-
-| | Plugin | Background agent *(optional)* |
-|---|:---:|:---:|
-| Interface inside Obsidian | ✅ | – |
-| Runs on iPhone, iPad, Android | ✅ | – |
-| No Python, no software to install | ✅ | – |
-| Daily overview while Obsidian is open | ✅ | ✅ |
-| Daily overview at 04:00 even when Obsidian is closed | – | ✅ |
-| Web interface in the browser (`127.0.0.1:5055`) | – | ✅ |
-| Command line (`sync`, `heute`, `projekt`) | – | ✅ |
-| Notes stay plain Markdown | ✅ | ✅ |
-
-Web interface of the background agent in the browser:
-
-<p align="center"><a href="bilder/agent/heute.png"><img src="bilder/agent/heute.png" width="620" alt="Hintergrund-Agent"></a></p>
-
-## Ready in 5 minutes
-
-| | macOS | Windows |
-|---|---|---|
-| **1. Download** | Unzip [`ICT-Techniker-Installer-3.0.0.zip`](dist/ICT-Techniker-Installer-3.0.0.zip) | Unzip [`ICT-Techniker-Installer-3.0.0.zip`](dist/ICT-Techniker-Installer-3.0.0.zip) |
-| **2. Run** | `ICT-Techniker-installieren-Mac.command` (right-click → Open) | Double-click `ICT-Techniker-installieren-Windows.bat` |
-| **3. Choose vault** | Enter the number, done | Enter the number, done |
-| **4. Go** | Reload Obsidian, click the briefcase icon ◆ on the left | Reload Obsidian, click the briefcase icon ◆ on the left |
-
-### Installer
-
-| macOS | Windows |
+| | |
 |---|---|
-| [![macOS](bilder/aktivieren/installer-mac_en.png)](bilder/aktivieren/installer-mac_en.png) | [![Windows](bilder/aktivieren/installer-windows_en.png)](bilder/aktivieren/installer-windows_en.png) |
+| Type | Obsidian community plugin (third-party plugin) |
+| Plugin ID | `ict-techniker` |
+| Plugin folder | `<vault>/.obsidian/plugins/ict-techniker/` |
+| Files | `main.js`, `manifest.json`, `styles.css` |
+| Platforms | Obsidian desktop (macOS, Windows, Linux) and Obsidian mobile (iPhone, iPad, Android) |
+| Dependencies | none. No Python, no administrator rights, no other plugins required. |
+| Optional | [Dataview](https://github.com/blacksmithgu/obsidian-dataview) for the queries in project overviews. ICT-Techniker works fully without it. |
+| Settings | stored per vault in `.obsidian/plugins/ict-techniker/data.json` |
 
-### Enable the plugin in 5 steps
+The background agent (Python, web interface at `127.0.0.1:5055`) is a separate, optional project. The plugin does not need it.
+
+## Install as a plugin
+
+Like any community plugin, ICT-Techniker goes into the folder `.obsidian/plugins/ict-techniker/` of your vault and is then turned on in Obsidian.
+
+**Short version (manual):**
+
+1. Download the three files `main.js`, `manifest.json` and `styles.css` from [Releases](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/latest).
+2. In your vault, create the folder `.obsidian/plugins/ict-techniker/` and copy the three files into it.
+3. Reload Obsidian, turn on community plugins under **Settings → Community plugins** and enable **ICT-Techniker**.
+4. Click the briefcase icon ◆ in the left ribbon.
+
+Other ways (BRAT, install script for macOS and Windows, mobile devices), updating and uninstalling: **[INSTALLATION_EN.md](INSTALLATION_EN.md)**.
+
+## Enable the plugin
 
 | | | |
 |---|---|---|
-| **1. Open settings**<br>[<img src="bilder/aktivieren/aktivieren-1-einstellungen_en.png" width="260" alt="Open settings">](bilder/aktivieren/aktivieren-1-einstellungen_en.png) | **2. Turn on community plugins**<br>[<img src="bilder/aktivieren/aktivieren-2-community_en.png" width="260" alt="Turn on community plugins">](bilder/aktivieren/aktivieren-2-community_en.png) | **3. Switch on ICT-Techniker**<br>[<img src="bilder/aktivieren/aktivieren-3-einschalten_en.png" width="260" alt="Switch on ICT-Techniker">](bilder/aktivieren/aktivieren-3-einschalten_en.png) |
+| **1. Open settings**<br>[<img src="bilder/aktivieren/aktivieren-1-einstellungen_en.png" width="260" alt="Open settings">](bilder/aktivieren/aktivieren-1-einstellungen_en.png) | **2. Turn on community plugins**<br>[<img src="bilder/aktivieren/aktivieren-2-community_en.png" width="260" alt="Turn on community plugins">](bilder/aktivieren/aktivieren-2-community_en.png) | **3. Enable ICT-Techniker**<br>[<img src="bilder/aktivieren/aktivieren-3-einschalten_en.png" width="260" alt="Enable ICT-Techniker">](bilder/aktivieren/aktivieren-3-einschalten_en.png) |
 | **4. Briefcase icon: open the view**<br>[<img src="bilder/aktivieren/aktivieren-4-ansicht_en.png" width="260" alt="Briefcase icon: open the view">](bilder/aktivieren/aktivieren-4-ansicht_en.png) | **5. Adjust settings**<br>[<img src="bilder/aktivieren/aktivieren-5-einstellungen_en.png" width="260" alt="Adjust settings">](bilder/aktivieren/aktivieren-5-einstellungen_en.png) | |
 
-Every step explained: **[INSTALLATION_EN.md, section 7](INSTALLATION_EN.md#7-enable-the-plugin-and-get-started)**. The Obsidian dialogs are shown simplified.
+Step by step: [INSTALLATION_EN.md, section 5](INSTALLATION_EN.md#5-enable-the-plugin). The Obsidian dialogs are shown simplified.
 
-No admin rights required. Every other way (manual, BRAT, background agent): **[INSTALLATION_EN.md](INSTALLATION_EN.md)**.
+## Privacy and safety
 
-## Safe and risk-free
-
-- 🔒 **Your data is yours.** Everything is Markdown in your vault, nothing goes to the internet.
-- ✍️ **Nothing is renamed or deleted.** The plugin creates new notes. It only changes existing ones when you trigger it: a task's status and dates, or missing folder links in a project overview. Only the daily overview is rewritten every day.
-- 🔁 **Always reversible.** The index is just a mirror and is rebuilt from the vault at startup.
-- 👤 **No admin rights.** Installed per vault, even on managed company laptops.
-- 🔓 **Open.** Source code under the MIT license, automated tests on every change.
-
-## For developers
-
-```bash
-npm install
-npm run dev      # watch build
-npm run build    # type check + production build (main.js)
-npm test         # plugin vs. agent: same actions, same files, six languages
-```
-
-Structure, architecture and release process: [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Local.** All data lives as Markdown in your vault. The plugin makes no network connections and needs no account.
+- **Nothing is renamed or deleted.** The plugin creates new notes. It only changes existing ones when you trigger it: status and date of a task, or missing folder links in a project overview. Only the daily overview is rewritten every day.
+- **Always reversible.** The index is only a mirror and is rebuilt from the vault at startup. If you disable or remove the plugin, all notes stay as they are.
+- **No personal data in the package.** A release contains only `main.js`, `manifest.json` and `styles.css`. Your settings (`data.json`) stay in your vault.
+- **Open.** Source code under the MIT license.
 
 ---
 
-**Search less. Get more done.**
-
-*ICT-Techniker: your vault, your projects, your overview.*
-
-<sub>All screenshots show fictitious sample data; inside Obsidian the view uses the colors and fonts of your theme. Obsidian is a trademark of Dynalist Inc.; ICT-Techniker is an independent project. License: [MIT](LICENSE).</sub>
+<sub>All screenshots show fictitious sample data; inside Obsidian the view uses your theme's colours and fonts. Obsidian is a trademark of Dynalist Inc.; ICT-Techniker is an independent project. License: [MIT](LICENSE).</sub>

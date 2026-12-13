@@ -2,14 +2,14 @@
 
 [Deutsch](README.md) · [English](README_EN.md) · **Español**
 
-**Gestión de proyectos directamente en Obsidian.**
+**Plugin de la comunidad de Obsidian para la gestión de proyectos.**
 Proyectos, tareas, actas, reuniones periódicas y todo el equipo: de un vistazo, como una pestaña en Obsidian, y todo sigue siendo Markdown puro.
 
-`Plugin de Obsidian` `macOS` `Windows` `Linux` `iPhone · iPad · Android` `100 % local` `🇩🇪 🇬🇧 🇫🇷 🇮🇹 🇪🇸 🇷🇴`
+`Plugin de la comunidad de Obsidian` `ID: ict-techniker` `macOS` `Windows` `Linux` `iPhone · iPad · Android` `100 % local` `🇩🇪 🇬🇧 🇫🇷 🇮🇹 🇪🇸 🇷🇴`
 
 [![Hoy: todas las tareas pendientes de un vistazo](bilder/marketing/hero_en.png)](bilder/marketing/hero_en.png)
 
-**[⬇ Instalar ahora](INSTALLATION_EN.md)** · [Guía de uso](docs/Guia_ES.md) · [Todos los idiomas](docs/README.md) · [Cambios](CHANGELOG.md)
+**[Instalación como plugin](INSTALLATION_ES.md)** · [Guía de uso](docs/Guia_ES.md) · [Todos los idiomas](docs/README.md)
 
 ---
 
@@ -23,7 +23,7 @@ Esa pregunta debería responderse en diez segundos, no en diez minutos.
 
 ## La solución
 
-ICT-Techniker añade una interfaz ligera de gestión de proyectos dentro de Obsidian. Sin una segunda herramienta, sin nube, sin silos de datos: el plugin lee y escribe archivos Markdown normales en su bóveda.
+ICT-Techniker es un plugin de la comunidad para Obsidian. Añade una interfaz ligera de gestión de proyectos dentro de Obsidian. Sin una segunda herramienta, sin nube, sin silos de datos: el plugin lee y escribe archivos Markdown normales en su bóveda.
 
 | | |
 |---|---|
@@ -92,63 +92,51 @@ La interfaz cambia con un clic. Las plantillas y carpetas se crean en el idioma 
 - 👀 Vista previa al pasar el ratón por cada enlace
 - 📊 Opcional: consultas de Dataview en cada vista general de proyecto
 
-## Plugin y agente en segundo plano
+## Ficha del plugin
 
-ICT-Techniker tiene dos partes que leen y escriben exactamente los mismos archivos. A la mayoría le basta con el plugin.
-
-| | Plugin | Agente en segundo plano *(opcional)* |
-|---|:---:|:---:|
-| Interfaz dentro de Obsidian | ✅ | – |
-| Funciona en iPhone, iPad, Android | ✅ | – |
-| Sin Python, sin instalar software | ✅ | – |
-| Resumen diario mientras Obsidian está abierto | ✅ | ✅ |
-| Resumen diario a las 04:00 aunque Obsidian esté cerrado | – | ✅ |
-| Interfaz web en el navegador (`127.0.0.1:5055`) | – | ✅ |
-| Línea de comandos (`sync`, `heute`, `projekt`) | – | ✅ |
-| Las notas siguen siendo Markdown puro | ✅ | ✅ |
-
-Interfaz web del agente en segundo plano en el navegador:
-
-<p align="center"><a href="bilder/agent/heute.png"><img src="bilder/agent/heute.png" width="620" alt="Hintergrund-Agent"></a></p>
-
-## Listo en 5 minutos
-
-| | macOS | Windows |
-|---|---|---|
-| **1. Descargar** | Descomprima [`ICT-Techniker-Installer-3.0.0.zip`](dist/ICT-Techniker-Installer-3.0.0.zip) | Descomprima [`ICT-Techniker-Installer-3.0.0.zip`](dist/ICT-Techniker-Installer-3.0.0.zip) |
-| **2. Ejecutar** | `ICT-Techniker-installieren-Mac.command` (clic derecho → Abrir) | Doble clic en `ICT-Techniker-installieren-Windows.bat` |
-| **3. Elegir bóveda** | Escriba el número, listo | Escriba el número, listo |
-| **4. Empezar** | Recargue Obsidian y pulse el icono del maletín ◆ a la izquierda | Recargue Obsidian y pulse el icono del maletín ◆ a la izquierda |
-
-### Instalador
-
-| macOS | Windows |
+| | |
 |---|---|
-| [![macOS](bilder/aktivieren/installer-mac_en.png)](bilder/aktivieren/installer-mac_en.png) | [![Windows](bilder/aktivieren/installer-windows_en.png)](bilder/aktivieren/installer-windows_en.png) |
+| Tipo | Plugin de la comunidad de Obsidian (plugin de terceros) |
+| ID del plugin | `ict-techniker` |
+| Carpeta del plugin | `<bóveda>/.obsidian/plugins/ict-techniker/` |
+| Archivos | `main.js`, `manifest.json`, `styles.css` |
+| Plataformas | Obsidian de escritorio (macOS, Windows, Linux) y Obsidian móvil (iPhone, iPad, Android) |
+| Dependencias | ninguna. No hace falta Python, ni derechos de administrador, ni otros plugins. |
+| Opcional | [Dataview](https://github.com/blacksmithgu/obsidian-dataview) para las consultas en las vistas de proyecto. ICT-Techniker funciona por completo sin él. |
+| Ajustes | se guardan por bóveda en `.obsidian/plugins/ict-techniker/data.json` |
 
-### Activar el plugin en 5 pasos
+El agente en segundo plano (Python, interfaz web en `127.0.0.1:5055`) es un proyecto aparte y opcional. El plugin no lo necesita.
+
+## Instalación como plugin
+
+Como cualquier plugin de la comunidad, ICT-Techniker se coloca en la carpeta `.obsidian/plugins/ict-techniker/` de su bóveda y después se activa en Obsidian.
+
+**Resumen (manual):**
+
+1. Descargue los tres archivos `main.js`, `manifest.json` y `styles.css` desde [Releases](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/latest).
+2. En su bóveda, cree la carpeta `.obsidian/plugins/ict-techniker/` y copie en ella los tres archivos.
+3. Recargue Obsidian, active los plugins de la comunidad en **Ajustes → Plugins de la comunidad** y active **ICT-Techniker**.
+4. Pulse el icono del maletín ◆ en la barra lateral izquierda.
+
+Otras vías (BRAT, script de instalación para macOS y Windows, dispositivos móviles), actualización y desinstalación: **[INSTALLATION_ES.md](INSTALLATION_ES.md)**.
+
+## Activar el plugin
 
 | | | |
 |---|---|---|
 | **1. Abrir los ajustes**<br>[<img src="bilder/aktivieren/aktivieren-1-einstellungen_en.png" width="260" alt="Abrir los ajustes">](bilder/aktivieren/aktivieren-1-einstellungen_en.png) | **2. Activar los plugins de la comunidad**<br>[<img src="bilder/aktivieren/aktivieren-2-community_en.png" width="260" alt="Activar los plugins de la comunidad">](bilder/aktivieren/aktivieren-2-community_en.png) | **3. Activar ICT-Techniker**<br>[<img src="bilder/aktivieren/aktivieren-3-einschalten_en.png" width="260" alt="Activar ICT-Techniker">](bilder/aktivieren/aktivieren-3-einschalten_en.png) |
 | **4. Icono del maletín: abrir la vista**<br>[<img src="bilder/aktivieren/aktivieren-4-ansicht_en.png" width="260" alt="Icono del maletín: abrir la vista">](bilder/aktivieren/aktivieren-4-ansicht_en.png) | **5. Ajustar la configuración**<br>[<img src="bilder/aktivieren/aktivieren-5-einstellungen_en.png" width="260" alt="Ajustar la configuración">](bilder/aktivieren/aktivieren-5-einstellungen_en.png) | |
 
-Todos los pasos explicados (en inglés): **[INSTALLATION_EN.md, sección 7](INSTALLATION_EN.md#7-enable-the-plugin-and-get-started)**. Los diálogos de Obsidian se muestran simplificados.
+Paso a paso: [INSTALLATION_ES.md, sección 5](INSTALLATION_ES.md#5-activar-el-plugin). Las capturas muestran la interfaz en inglés; los diálogos de Obsidian aparecen simplificados.
 
-No se necesitan derechos de administrador. Todas las demás vías (manual, BRAT, agente en segundo plano): **[INSTALLATION_EN.md](INSTALLATION_EN.md)**.
+## Privacidad y seguridad
 
-## Seguro y sin riesgos
-
-- 🔒 **Sus datos son suyos.** Todo es Markdown en su bóveda, nada sale a Internet.
-- ✍️ **Nada se renombra ni se borra.** El plugin crea notas nuevas. Solo modifica las existentes cuando usted lo indica: estado y fechas de una tarea, o enlaces de carpetas que faltan en una vista de proyecto. Solo el resumen diario se reescribe cada día.
-- 🔁 **Siempre reversible.** El índice es solo un reflejo y se reconstruye a partir de la bóveda al iniciar.
-- 👤 **Sin derechos de administrador.** Se instala por bóveda, también en portátiles corporativos gestionados.
-- 🔓 **Abierto.** Código fuente con licencia MIT, pruebas automáticas en cada cambio.
+- **Local.** Todos los datos están en Markdown en su bóveda. El plugin no establece conexiones de red y no necesita cuenta.
+- **Nada se renombra ni se borra.** El plugin crea notas nuevas. Solo modifica las existentes cuando usted lo indica: estado y fechas de una tarea, o enlaces de carpetas que faltan en una vista de proyecto. Solo el resumen diario se reescribe cada día.
+- **Siempre reversible.** El índice es solo un reflejo y se reconstruye a partir de la bóveda al iniciar. Si desactiva o elimina el plugin, todas las notas quedan intactas.
+- **Sin datos personales en el paquete.** Una versión contiene solo `main.js`, `manifest.json` y `styles.css`. Sus ajustes (`data.json`) se quedan en su bóveda.
+- **Abierto.** Código fuente con licencia MIT.
 
 ---
-
-**Buscar menos. Hacer más.**
-
-*ICT-Techniker: su bóveda, sus proyectos, su visión general.*
 
 <sub>Todas las capturas muestran datos ficticios; dentro de Obsidian la vista usa los colores y fuentes de su tema. Obsidian es una marca de Dynalist Inc.; ICT-Techniker es un proyecto independiente. Licencia: [MIT](LICENSE).</sub>
