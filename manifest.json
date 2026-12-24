@@ -1,0 +1,10 @@
+{
+	"id": "ict-techniker",
+	"name": "ICT-Techniker",
+	"version": "3.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Project management in your vault: today view, tasks, projects with fixed folders, document templates, recurring meetings with action items and team.",
+	"author": "Lugi-Geek",
+	"authorUrl": "https://github.com/Lugi-Geek",
+	"isDesktopOnly": false
+}
