@@ -12,7 +12,7 @@ ICT-Techniker es un plugin de Obsidian para la **gestión de proyectos directame
 
 La guía detallada para macOS y Windows, con comprobación del sistema, actualización y desinstalación, está en **[INSTALLATION_EN.md](../INSTALLATION_EN.md)** (inglés) e **[INSTALLATION.md](../INSTALLATION.md)** (alemán). En resumen:
 
-1. Descomprima [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip).
+1. Descomprima [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip).
 2. macOS: `ICT-Techniker-installieren-Mac.command` (clic derecho → Abrir) · Windows: doble clic en `ICT-Techniker-installieren-Windows.bat`.
 3. Elija su bóveda, recargue Obsidian y active ICT-Techniker en **Ajustes → Plugins de la comunidad**.
 
@@ -136,7 +136,7 @@ Los resúmenes de proyecto incluyen una consulta Dataview de las tareas abiertas
 
 ## 13. Opcional: agente en segundo plano
 
-El agente en segundo plano (Python) escribe el resumen del día aunque Obsidian esté cerrado y ofrece la misma interfaz en el navegador en `http://127.0.0.1:5055`. Usa exactamente los mismos archivos que el plugin. Mientras el agente esté activo, desactive **Resumen del día** en el plugin. Instalación: [INSTALLATION_EN.md, sección 8](../INSTALLATION_EN.md#8-optional-background-agent).
+El agente en segundo plano (Python) escribe el resumen del día aunque Obsidian esté cerrado y ofrece la misma interfaz en el navegador en `http://127.0.0.1:5055`. Usa exactamente los mismos archivos que el plugin. Mientras el agente esté activo, desactive **Resumen del día** en el plugin.
 
 Línea de comandos del agente: `python agent.py sync` · `python agent.py heute` (hoy) · `python agent.py projekt "Nombre"` · `python agent.py info`
 

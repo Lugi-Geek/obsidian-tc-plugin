@@ -33,7 +33,7 @@ Fertige Texte zum Kopieren: GitHub-Profil, Release, Obsidian-Community-Verzeichn
 
 > Project management right inside Obsidian: today view, tasks, projects with a fixed folder structure, document templates, recurring meetings with action items and team. Desktop and mobile, six languages, 100 % local, everything stays Markdown.
 
-**Website:** `https://github.com/LUM-BitHawk/Obsidian-Agent#readme`
+**Website:** `https://github.com/Lugi-Geek/obsidian-tc-plugin#readme`
 
 **Topics:**
 `obsidian` `obsidian-plugin` `obsidian-md` `project-management` `task-management` `markdown` `jour-fixe` `meeting-minutes` `team-management` `productivity` `local-first` `typescript` `python`
@@ -77,9 +77,9 @@ Eintrag für `community-plugins.json` im Repository [obsidianmd/obsidian-release
 {
   "id": "ict-techniker",
   "name": "ICT-Techniker",
-  "author": "LUM-BitHawk",
+  "author": "Lugi-Geek",
   "description": "Project management in your vault: today view, tasks, projects with fixed folders, document templates, recurring meetings with action items and team.",
-  "repo": "LUM-BitHawk/Obsidian-Agent"
+  "repo": "Lugi-Geek/obsidian-tc-plugin"
 }
 ```
 
@@ -129,7 +129,7 @@ Voraussetzungen vor dem Einreichen: GitHub-Release mit `main.js`, `manifest.json
 > ✅ Ein Klick: Projekt mit kompletter Ablage
 > ✅ Pendenzen wandern automatisch in die nächste Sitzung
 > ✅ Reines Markdown, 100 % lokal
-> Kostenlos und Open Source: github.com/LUM-BitHawk/Obsidian-Agent
+> Kostenlos und Open Source: github.com/Lugi-Geek/obsidian-tc-plugin
 > #Obsidian #Projektmanagement #ICT #Produktivität
 
 **LinkedIn (EN)**
@@ -138,11 +138,11 @@ Voraussetzungen vor dem Einreichen: GitHub-Release mit `main.js`, `manifest.json
 > ✅ One click: a project with its complete folder structure
 > ✅ Open action items move into the next meeting automatically
 > ✅ Plain Markdown, 100 % local
-> Free and open source: github.com/LUM-BitHawk/Obsidian-Agent
+> Free and open source: github.com/Lugi-Geek/obsidian-tc-plugin
 > #Obsidian #ProjectManagement #Productivity
 
 **Kurzpost (max. 280 Zeichen)**
-> ICT-Techniker 3.0: Projektmanagement direkt in Obsidian. Heute, Tasks, Projekte, Jour Fixe und Team in einem Tab, auf Desktop und Handy. Reines Markdown, 100 % lokal, Open Source. github.com/LUM-BitHawk/Obsidian-Agent #Obsidian
+> ICT-Techniker 3.0: Projektmanagement direkt in Obsidian. Heute, Tasks, Projekte, Jour Fixe und Team in einem Tab, auf Desktop und Handy. Reines Markdown, 100 % lokal, Open Source. github.com/Lugi-Geek/obsidian-tc-plugin #Obsidian
 
 ---
 

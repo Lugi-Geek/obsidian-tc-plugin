@@ -12,7 +12,7 @@ ICT-Techniker is an Obsidian plugin for **project management right inside your v
 
 The detailed guide for macOS and Windows, including system check, updating and uninstalling, is in **[INSTALLATION_EN.md](../INSTALLATION_EN.md)**. In short:
 
-1. Unzip [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip).
+1. Unzip [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip).
 2. macOS: `ICT-Techniker-installieren-Mac.command` (right-click → Open) · Windows: double-click `ICT-Techniker-installieren-Windows.bat`.
 3. Choose your vault, reload Obsidian, enable ICT-Techniker under **Settings → Community plugins**.
 
@@ -136,7 +136,7 @@ The project overviews contain a Dataview query of the open tasks. Enable the **D
 
 ## 13. Optional: background agent
 
-The background agent (Python) writes the daily overview even when Obsidian is closed and offers the same interface in the browser at `http://127.0.0.1:5055`. It uses exactly the same files as the plugin. While the agent runs, switch off **Daily overview** in the plugin. Installation: [INSTALLATION_EN.md, section 8](../INSTALLATION_EN.md#8-optional-background-agent).
+The background agent (Python) writes the daily overview even when Obsidian is closed and offers the same interface in the browser at `http://127.0.0.1:5055`. It uses exactly the same files as the plugin. While the agent runs, switch off **Daily overview** in the plugin.
 
 Agent command line: `python agent.py sync` · `python agent.py heute` (today) · `python agent.py projekt "Name"` · `python agent.py info`
 

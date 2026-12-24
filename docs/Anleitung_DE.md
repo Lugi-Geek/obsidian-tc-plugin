@@ -12,7 +12,7 @@ ICT-Techniker ist ein Obsidian-Plugin für das **Projektmanagement direkt im Vau
 
 Die ausführliche Anleitung für macOS und Windows, inklusive Systemprüfung, Update und Deinstallation, steht in **[INSTALLATION.md](../INSTALLATION.md)**. Kurzfassung:
 
-1. [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip) entpacken.
+1. [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip) entpacken.
 2. macOS: `ICT-Techniker-installieren-Mac.command` (Rechtsklick → Öffnen) · Windows: `ICT-Techniker-installieren-Windows.bat` doppelklicken.
 3. Vault wählen, Obsidian neu laden, unter **Einstellungen → Community-Erweiterungen** ICT-Techniker aktivieren.
 
@@ -136,7 +136,7 @@ Die Projektübersichten enthalten eine Dataview-Abfrage der offenen Tasks. Dafü
 
 ## 13. Optional: Hintergrund-Agent
 
-Der Hintergrund-Agent (Python) schreibt die Tagesübersicht auch dann, wenn Obsidian geschlossen ist, und bietet dieselbe Oberfläche im Browser unter `http://127.0.0.1:5055`. Er nutzt exakt dieselben Dateien wie das Plugin. Läuft der Agent, im Plugin den Schalter **Tagesübersicht** ausschalten. Installation: [INSTALLATION.md, Abschnitt 8](../INSTALLATION.md#8-optional-hintergrund-agent).
+Der Hintergrund-Agent (Python) schreibt die Tagesübersicht auch dann, wenn Obsidian geschlossen ist, und bietet dieselbe Oberfläche im Browser unter `http://127.0.0.1:5055`. Er nutzt exakt dieselben Dateien wie das Plugin. Läuft der Agent, im Plugin den Schalter **Tagesübersicht** ausschalten.
 
 Kommandozeile des Agents: `python agent.py sync` · `python agent.py heute` · `python agent.py projekt "Name"` · `python agent.py info`
 

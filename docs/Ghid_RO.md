@@ -12,7 +12,7 @@ ICT-Techniker este un plugin Obsidian pentru **managementul proiectelor direct �
 
 Ghidul detaliat pentru macOS și Windows, cu verificarea sistemului, actualizare și dezinstalare, se află în **[INSTALLATION_EN.md](../INSTALLATION_EN.md)** (engleză) și **[INSTALLATION.md](../INSTALLATION.md)** (germană). Pe scurt:
 
-1. Dezarhivați [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip).
+1. Dezarhivați [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip).
 2. macOS: `ICT-Techniker-installieren-Mac.command` (clic dreapta → Deschide) · Windows: dublu clic pe `ICT-Techniker-installieren-Windows.bat`.
 3. Alegeți vault-ul, reîncărcați Obsidian și activați ICT-Techniker în **Setări → Pluginuri ale comunității**.
 
@@ -136,7 +136,7 @@ Prezentările de proiect conțin o interogare Dataview a sarcinilor deschise. Pe
 
 ## 13. Opțional: agentul de fundal
 
-Agentul de fundal (Python) scrie rezumatul zilei chiar și când Obsidian este închis și oferă aceeași interfață în browser la `http://127.0.0.1:5055`. Folosește exact aceleași fișiere ca pluginul. Cât timp agentul rulează, dezactivați **Rezumatul zilei** în plugin. Instalare: [INSTALLATION_EN.md, secțiunea 8](../INSTALLATION_EN.md#8-optional-background-agent).
+Agentul de fundal (Python) scrie rezumatul zilei chiar și când Obsidian este închis și oferă aceeași interfață în browser la `http://127.0.0.1:5055`. Folosește exact aceleași fișiere ca pluginul. Cât timp agentul rulează, dezactivați **Rezumatul zilei** în plugin.
 
 Linia de comandă a agentului: `python agent.py sync` · `python agent.py heute` (azi) · `python agent.py projekt "Nume"` · `python agent.py info`
 

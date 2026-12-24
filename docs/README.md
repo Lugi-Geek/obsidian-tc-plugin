@@ -8,8 +8,9 @@
 |---|---|
 | 🇩🇪 Deutsch | [INSTALLATION.md](../INSTALLATION.md) |
 | 🇬🇧 English | [INSTALLATION_EN.md](../INSTALLATION_EN.md) |
+| 🇪🇸 Español | [INSTALLATION_ES.md](../INSTALLATION_ES.md) |
 
-macOS und Windows, Systemprüfung (`sw_vers`, `softwareupdate --list-full-installers`, `winver`), Plugin, Hintergrund-Agent, Update, Deinstallation, Problemlösung · macOS and Windows, system check, plugin, background agent, update, uninstall, troubleshooting.
+Voraussetzungen, Download, Plugin-Ordner finden, Dateien kopieren, aktivieren, Handy, BRAT, Installationsskript, Update, Deinstallation, Problemlösung · requirements, download, plugin folder, copy, enable, mobile, BRAT, install script, update, uninstall, troubleshooting.
 
 ## Handbücher · User guides
 
@@ -26,11 +27,8 @@ macOS und Windows, Systemprüfung (`sw_vers`, `softwareupdate --list-full-instal
 
 | | Datei / File |
 |---|---|
-| **Plugin + Installer (macOS, Windows)** | [ICT-Techniker-Installer-3.0.0.zip](../dist/ICT-Techniker-Installer-3.0.0.zip) |
-| Plugin allein · plugin only | [ict-techniker-3.0.0.zip](../dist/ict-techniker-3.0.0.zip) |
-| Hintergrund-Agent macOS 10.15+ · background agent | [Obsidian-Agent-2.0.0-Mac.zip](../companion/releases/Obsidian-Agent-2.0.0-Mac.zip) |
-| Hintergrund-Agent Windows 10 / 11 · background agent | [Obsidian-Agent-Setup-2.0.0-Windows.zip](../companion/releases/Obsidian-Agent-Setup-2.0.0-Windows.zip) |
-| Agent Quellcode, portabel · source, portable | [Obsidian-Agent-2.0.0-Quellcode.zip](../companion/releases/Obsidian-Agent-2.0.0-Quellcode.zip) |
+| **Plugin + Installer (macOS, Windows)** | [ICT-Techniker-Installer-3.0.0.zip](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip) |
+| Plugin allein · plugin only | [ict-techniker-3.0.0.zip](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ict-techniker-3.0.0.zip) |
 
 ## Screenshots
 
@@ -72,7 +70,7 @@ Weboberfläche des Hintergrund-Agents · web interface of the background agent: 
 
 ### 🇩🇪 Deutsch
 
-1. [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip) herunterladen und entpacken.
+1. [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip) herunterladen und entpacken.
 2. **macOS:** Rechtsklick auf `ICT-Techniker-installieren-Mac.command` → **Öffnen**. **Windows:** `ICT-Techniker-installieren-Windows.bat` doppelklicken; bei «Der Computer wurde durch Windows geschützt»: **Weitere Informationen → Trotzdem ausführen**.
 3. Nummer des Vaults eingeben, Obsidian neu laden, unter **Einstellungen → Community-Erweiterungen** ICT-Techniker aktivieren und links auf das Koffer-Symbol klicken.
 
@@ -80,7 +78,7 @@ Weboberfläche des Hintergrund-Agents · web interface of the background agent: 
 
 ### 🇬🇧 English
 
-1. Download [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip) and unzip it.
+1. Download [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip) and unzip it.
 2. **macOS:** right-click `ICT-Techniker-installieren-Mac.command` → **Open**. **Windows:** double-click `ICT-Techniker-installieren-Windows.bat`; if “Windows protected your PC” appears: **More info → Run anyway**.
 3. Enter the number of your vault, reload Obsidian, enable ICT-Techniker under **Settings → Community plugins** and click the briefcase icon on the left.
 
@@ -88,7 +86,7 @@ Weboberfläche des Hintergrund-Agents · web interface of the background agent: 
 
 ### 🇫🇷 Français
 
-1. Téléchargez [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip) et décompressez-le.
+1. Téléchargez [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip) et décompressez-le.
 2. **macOS :** clic droit sur `ICT-Techniker-installieren-Mac.command` → **Ouvrir**. **Windows :** double-cliquez sur `ICT-Techniker-installieren-Windows.bat` ; si « Windows a protégé votre ordinateur » s'affiche : **Informations complémentaires → Exécuter quand même**.
 3. Saisissez le numéro de votre coffre, rechargez Obsidian, activez ICT-Techniker sous **Paramètres → Plugins communautaires** et cliquez sur l'icône de mallette à gauche.
 
@@ -96,7 +94,7 @@ Weboberfläche des Hintergrund-Agents · web interface of the background agent: 
 
 ### 🇮🇹 Italiano
 
-1. Scaricare [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip) ed estrarlo.
+1. Scaricare [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip) ed estrarlo.
 2. **macOS:** clic destro su `ICT-Techniker-installieren-Mac.command` → **Apri**. **Windows:** doppio clic su `ICT-Techniker-installieren-Windows.bat`; se compare «Windows ha protetto il PC»: **Ulteriori informazioni → Esegui comunque**.
 3. Inserire il numero del vault, ricaricare Obsidian, attivare ICT-Techniker in **Impostazioni → Plugin della community** e fare clic sull'icona della valigetta a sinistra.
 
@@ -104,7 +102,7 @@ Weboberfläche des Hintergrund-Agents · web interface of the background agent: 
 
 ### 🇪🇸 Español
 
-1. Descargue [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip) y descomprímalo.
+1. Descargue [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip) y descomprímalo.
 2. **macOS:** clic derecho en `ICT-Techniker-installieren-Mac.command` → **Abrir**. **Windows:** doble clic en `ICT-Techniker-installieren-Windows.bat`; si aparece «Windows protegió su PC»: **Más información → Ejecutar de todas formas**.
 3. Escriba el número de su bóveda, recargue Obsidian, active ICT-Techniker en **Ajustes → Plugins de la comunidad** y pulse el icono del maletín a la izquierda.
 
@@ -112,7 +110,7 @@ Weboberfläche des Hintergrund-Agents · web interface of the background agent: 
 
 ### 🇷🇴 Română
 
-1. Descărcați [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip) și dezarhivați-l.
+1. Descărcați [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip) și dezarhivați-l.
 2. **macOS:** clic dreapta pe `ICT-Techniker-installieren-Mac.command` → **Deschide**. **Windows:** dublu clic pe `ICT-Techniker-installieren-Windows.bat`; dacă apare „Windows a protejat PC-ul”: **Mai multe informații → Rulează oricum**.
 3. Introduceți numărul vault-ului, reîncărcați Obsidian, activați ICT-Techniker în **Setări → Pluginuri ale comunității** și faceți clic pe pictograma servietei din stânga.
 

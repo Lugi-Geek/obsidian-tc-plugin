@@ -12,7 +12,7 @@ ICT-Techniker è un plugin di Obsidian per la **gestione dei progetti direttamen
 
 La guida dettagliata per macOS e Windows, con verifica del sistema, aggiornamento e disinstallazione, si trova in **[INSTALLATION_EN.md](../INSTALLATION_EN.md)** (inglese) e **[INSTALLATION.md](../INSTALLATION.md)** (tedesco). In breve:
 
-1. Estrarre [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip).
+1. Estrarre [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip).
 2. macOS: `ICT-Techniker-installieren-Mac.command` (clic destro → Apri) · Windows: doppio clic su `ICT-Techniker-installieren-Windows.bat`.
 3. Scegliere il vault, ricaricare Obsidian, attivare ICT-Techniker in **Impostazioni → Plugin della community**.
 
@@ -136,7 +136,7 @@ Le panoramiche dei progetti contengono una query Dataview delle attività aperte
 
 ## 13. Facoltativo: agente in background
 
-L'agente in background (Python) scrive il riepilogo del giorno anche quando Obsidian è chiuso e offre la stessa interfaccia nel browser su `http://127.0.0.1:5055`. Usa esattamente gli stessi file del plugin. Quando l'agente è attivo, disattivare **Riepilogo del giorno** nel plugin. Installazione: [INSTALLATION_EN.md, sezione 8](../INSTALLATION_EN.md#8-optional-background-agent).
+L'agente in background (Python) scrive il riepilogo del giorno anche quando Obsidian è chiuso e offre la stessa interfaccia nel browser su `http://127.0.0.1:5055`. Usa esattamente gli stessi file del plugin. Quando l'agente è attivo, disattivare **Riepilogo del giorno** nel plugin.
 
 Riga di comando dell'agente: `python agent.py sync` · `python agent.py heute` (oggi) · `python agent.py projekt "Nome"` · `python agent.py info`
 

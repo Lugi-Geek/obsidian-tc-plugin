@@ -12,7 +12,7 @@ ICT-Techniker est un plugin Obsidian pour la **gestion de projet directement dan
 
 Le guide détaillé pour macOS et Windows, avec vérification du système, mise à jour et désinstallation, se trouve dans **[INSTALLATION_EN.md](../INSTALLATION_EN.md)** (anglais) et **[INSTALLATION.md](../INSTALLATION.md)** (allemand). En bref :
 
-1. Décompressez [`ICT-Techniker-Installer-3.0.0.zip`](../dist/ICT-Techniker-Installer-3.0.0.zip).
+1. Décompressez [`ICT-Techniker-Installer-3.0.0.zip`](https://github.com/Lugi-Geek/obsidian-tc-plugin/releases/download/3.0.0/ICT-Techniker-Installer-3.0.0.zip).
 2. macOS : `ICT-Techniker-installieren-Mac.command` (clic droit → Ouvrir) · Windows : double-cliquez sur `ICT-Techniker-installieren-Windows.bat`.
 3. Choisissez votre coffre, rechargez Obsidian, activez ICT-Techniker sous **Paramètres → Plugins communautaires**.
 
@@ -136,7 +136,7 @@ Les aperçus de projet contiennent une requête Dataview des tâches ouvertes. A
 
 ## 13. Facultatif : agent d'arrière-plan
 
-L'agent d'arrière-plan (Python) écrit l'aperçu du jour même quand Obsidian est fermé et propose la même interface dans le navigateur à l'adresse `http://127.0.0.1:5055`. Il utilise exactement les mêmes fichiers que le plugin. Quand l'agent tourne, désactivez **Aperçu du jour** dans le plugin. Installation : [INSTALLATION_EN.md, section 8](../INSTALLATION_EN.md#8-optional-background-agent).
+L'agent d'arrière-plan (Python) écrit l'aperçu du jour même quand Obsidian est fermé et propose la même interface dans le navigateur à l'adresse `http://127.0.0.1:5055`. Il utilise exactement les mêmes fichiers que le plugin. Quand l'agent tourne, désactivez **Aperçu du jour** dans le plugin.
 
 Ligne de commande de l'agent : `python agent.py sync` · `python agent.py heute` (aujourd'hui) · `python agent.py projekt "Nom"` · `python agent.py info`
 
