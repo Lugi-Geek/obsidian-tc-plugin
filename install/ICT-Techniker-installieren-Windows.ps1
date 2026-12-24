@@ -20,7 +20,7 @@ $ProgressPreference = "SilentlyContinue"   # macht Invoke-WebRequest in PowerShe
 try { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 } catch {}
 try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch {}
 
-$Repo       = "LUM-BitHawk/Obsidian-Agent"
+$Repo       = "Lugi-Geek/obsidian-tc-plugin"
 $Branch     = "main"
 $PluginId   = "ict-techniker"
 $Dateien    = @("main.js", "manifest.json", "styles.css")

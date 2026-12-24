@@ -15,7 +15,7 @@
 # =============================================================================
 # (kein "set -u": macOS hat bash 3.2)
 
-REPO="LUM-BitHawk/Obsidian-Agent"
+REPO="Lugi-Geek/obsidian-tc-plugin"
 BRANCH="main"
 PLUGIN_ID="ict-techniker"
 DATEIEN=(main.js manifest.json styles.css)
