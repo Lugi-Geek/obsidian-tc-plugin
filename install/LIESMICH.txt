@@ -1,0 +1,10 @@
+ICT-Techniker 3.0.0 - Obsidian-Plugin installieren
+
+macOS:    Rechtsklick auf ICT-Techniker-installieren-Mac.command, dann "Oeffnen".
+Windows:  ZIP zuerst ganz entpacken, dann Doppelklick auf ICT-Techniker-installieren-Windows.bat.
+
+Danach die Nummer des Vaults eingeben, Obsidian neu laden und unter
+Einstellungen > Community-Plugins den Schalter bei ICT-Techniker pruefen.
+
+Alle Dateien in diesem Ordner zusammen lassen.
+Anleitung: https://github.com/Lugi-Geek/obsidian-tc-plugin/blob/main/INSTALLATION.md
